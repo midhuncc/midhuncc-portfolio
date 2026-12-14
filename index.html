@@ -18,66 +18,7 @@
 <link rel="preload" as="image" href="assets/portrait.webp" imagesrcset="assets/portrait-720.webp 720w, assets/portrait.webp 1122w" imagesizes="(max-width: 899px) 90vw, 70vh">
 <link rel="stylesheet" href="style.css">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
-
-<style>
-/* Certifications section */
-.certifications {
-  padding-block: 60px clamp(90px, 15vh, 170px);
-}
-
-.certification-list {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0;
-  margin-top: 48px;
-  border-top: 1px solid var(--line);
-}
-
-.certification-list li {
-  position: relative;
-  padding: 21px 18px 21px 34px;
-  border-bottom: 1px solid var(--line);
-  font-family: Archivo, system-ui, sans-serif;
-  font-size: clamp(1.05rem, 1.65vw, 1.35rem);
-  font-weight: 550;
-  line-height: 1.4;
-  transition: color .3s, padding-left .35s var(--ease), background .3s;
-}
-
-.certification-list li::before {
-  content: "";
-  position: absolute;
-  left: 8px;
-  top: 50%;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--blue);
-  box-shadow: 0 0 14px var(--violet);
-  transform: translateY(-50%);
-}
-
-.certification-list li:hover {
-  color: #fff;
-  padding-left: 42px;
-  background: linear-gradient(90deg, rgba(146,85,255,.09), transparent);
-}
-
-@media (min-width: 760px) {
-  .certification-list {
-    grid-template-columns: 1fr 1fr;
-    column-gap: 40px;
-  }
-
-  .certification-list li {
-    min-height: 82px;
-    display: flex;
-    align-items: center;
-  }
-}
-</style>
 </head>
-
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="ambient" aria-hidden="true"><i></i><i></i></div>
@@ -87,16 +28,7 @@
 <header class="header">
   <a href="#home" class="logo">Midhun C C</a>
   <nav class="nav" id="nav" aria-label="Sections">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#education">Education</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#leadership">Leadership</a>
-    <a href="#achievements">Achievements</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#contact">Contact</a>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#leadership">Leadership</a><a href="#achievements">Achievements</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
     <span class="nav-ink" aria-hidden="true"></span>
   </nav>
   <a class="cv magnet" href="Midhun-C-C-Resume.pdf" download>Resume / CV</a>
@@ -234,7 +166,26 @@
       <p>AWH Engineering College<br>APJ Abdul Kalam Technological University (KTU)</p>
     </article>
   </div>
-  <p class="cert"><span>Certification</span> Python for ML &amp; AI Workshop, Infocampus</p>
+
+  <!-- Certifications: displayed directly below Education -->
+  <div id="certifications" class="certifications-list">
+    <p class="cert"><span>Certification</span> Effective Speaking and Listening Skills</p>
+    <p class="cert"><span>Certification</span> Problem Solving &amp; Innovation (Basic Level)</p>
+    <p class="cert"><span>Certification</span> Internal Smart India Hackathon 2025</p>
+    <p class="cert"><span>Certification</span> Explore AI Basics</p>
+    <p class="cert"><span>Certification</span> Introduction to GitHub</p>
+    <p class="cert"><span>Certification</span> Introduction to Prompt Engineering with GitHub Copilot</p>
+    <p class="cert"><span>Certification</span> Introduction to Machine Learning Concepts</p>
+    <p class="cert"><span>Certification</span> Introduction to GitHub Copilot</p>
+    <p class="cert"><span>Certification</span> Python for Machine Learning &amp; AI — Practical Workshop</p>
+    <p class="cert"><span>Certification</span> Introduction to UI/UX</p>
+    <p class="cert"><span>Certification</span> Level Up with AI</p>
+    <p class="cert"><span>Certification</span> AI for Beginners Workshop</p>
+    <p class="cert"><span>Certification</span> DSA Using C Workshop</p>
+    <p class="cert"><span>Certification</span> Digital Edge 101</p>
+    <p class="cert"><span>Certification</span> Pitch Night Edition</p>
+    <p class="cert"><span>Certification</span> AI/ML — Hands-On Training</p>
+  </div>
 </section>
 
 <!-- Skills -->
@@ -345,29 +296,6 @@
   </div>
 </section>
 
-<!-- Certifications -->
-<section id="certifications" class="certifications wrap">
-  <h2 class="title reveal-title">Certifications</h2>
-  <ul class="certification-list">
-    <li>Effective Speaking and Listening Skills</li>
-    <li>Problem Solving &amp; Innovation (Basic Level)</li>
-    <li>Internal Smart India Hackathon 2025</li>
-    <li>Explore AI Basics</li>
-    <li>Introduction to GitHub</li>
-    <li>Introduction to Prompt Engineering with GitHub Copilot</li>
-    <li>Introduction to Machine Learning Concepts</li>
-    <li>Introduction to GitHub Copilot</li>
-    <li>Python for Machine Learning &amp; AI — Practical Workshop</li>
-    <li>Introduction to UI/UX</li>
-    <li>Level Up with AI</li>
-    <li>AI for Beginners Workshop</li>
-    <li>DSA Using C Workshop</li>
-    <li>Digital Edge 101</li>
-    <li>Pitch Night Edition</li>
-    <li>AI/ML — Hands-On Training</li>
-  </ul>
-</section>
-
 <!-- Contact -->
 <section id="contact" class="contact">
   <div class="horizon" aria-hidden="true"></div>
@@ -407,5 +335,3 @@
 <script src="script.js"></script>
 </body>
 </html>
-
-
